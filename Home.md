@@ -6,3 +6,4 @@ Welcome to the fith wiki!
 * add structs
 * add sizeof
 * add "debug" to enable live debugging
+* integrate upgraded malloc, add malloc, work out memory model
